@@ -56,23 +56,19 @@ Accessibility Considerations
 
 Credits and Sources
 Research and references
-- BetaWiki, MacOS: https://betawiki.net/wiki/MacOS
-- First Versions, Apple Mac OS: https://www.firstversions.com/2016/03/apple-mac-os.html
-- EBSCO Research Starters, Introduction to the Apple Macintosh: https://www.ebsco.com/research-starters/computer-science/introduction-apple-macintosh/
-- O.H. 42Fifty, The Rise of Apple Inc.: https://oh42fifty.org/2019/01/29/the-rise-of-apple-inc/
-- Infinite Mac: https://infinitemac.org/
-- Apple, Macintosh Human Interface Guidelines (1992): - https://vintageapple.org/inside_r/pdf/Human_Interface_Guidelines_1992.pdf
-- Interface Experience, Apple Macintosh Plus: https://interface-experience.org/objects/apple-macintosh-plus/
-- emaculation.com forum thread: https://www.emaculation.com/forum/viewtopic.php?t=9742
-
-Video sources
-- https://youtu.be/1tQ5XwvjPmA
-- https://www.youtube.com/watch?v=wlolwhUPh3w
-- https://youtu.be/r119c4PIJGI
-  
-Assets
-- Startup chime (macintosh_128k_chime.mp3): [source]
-- Disk insert and eject sounds (insertdisk.wav, takeoutdisk.mp3)
+1. BetaWiki, MacOS: https://betawiki.net/wiki/MacOS
+2. First Versions, Apple Mac OS: https://www.firstversions.com/2016/03/apple-mac-os.html
+3. EBSCO Research Starters, Introduction to the Apple Macintosh: https://www.ebsco.com/research-starters/computer-science/introduction-apple-macintosh/
+4.  O.H. 42Fifty, The Rise of Apple Inc.: https://oh42fifty.org/2019/01/29/the-rise-of-apple-inc/
+5. Infinite Mac: https://infinitemac.org/
+6. Apple, Macintosh Human Interface Guidelines (1992): - https://vintageapple.org/inside_r/pdf/Human_Interface_Guidelines_1992.pdf
+7. Interface Experience, Apple Macintosh Plus: https://interface-experience.org/objects/apple-macintosh-plus/
+8. emaculation.com forum thread: https://www.emaculation.com/forum/viewtopic.php?t=9742
+9. https://youtu.be/1tQ5XwvjPmA
+10. https://www.youtube.com/watch?v=wlolwhUPh3w
+11. https://youtu.be/r119c4PIJGI
+12. Startup chime (macintosh_128k_chime.mp3): [source]
+13. Disk insert and eject sounds (insertdisk.wav, takeoutdisk.mp3)
 
 AI Use Note
 I use Claude and Gemini to help me with the layout and to come up with the container wrapping for my elements, like the floppy disk and the Mac in general. I also used JavaScript to handle the looping, as well as the click-and-drag functionality and animations.
